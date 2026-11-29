@@ -5,7 +5,6 @@ from pathlib import Path
 import pytest
 
 pytest.importorskip("gradio")
-
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -17,8 +16,16 @@ def _load_app():
     return module
 
 
-def test_app_builds_and_model_card_renders(tmp_path):
+def test_app_builds_and_search_works(trained, small_data, tmp_path):
+    from contractor_matcher import save_artifacts
+    from contractor_matcher.pipeline import NN_NAME
     app = _load_app()
-    model, threshold, report, contractors = app.load_or_train(tmp_path)
-    assert "Synthetic data" in app.model_card_md(report, threshold)
-    assert app.build_demo(model, threshold, report, contractors) is not None
+    save_artifacts(trained, tmp_path)
+    contractors = small_data[0]
+    demo = app.build_demo(trained.models, trained.thresholds, trained.chosen, trained.report, contractors)
+    assert demo is not None
+    assert "Synthetic data" in app.model_card_md(trained.report, trained.thresholds)
+    prep = app.prepare_contractors(contractors)
+    fig = app.job_map(prep, prep.head(10), prep.head(3), "dublin", 60)
+    assert fig is not None
+    assert NN_NAME in trained.models

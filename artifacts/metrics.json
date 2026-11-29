@@ -1,140 +1,286 @@
 {
   "data": {
     "synthetic": true,
-    "contractors": 300,
-    "job_offers": 6000,
-    "accept_rate": 0.839,
-    "train_contractors": 240,
-    "test_contractors": 60,
+    "contractors": 500,
+    "job_offers": 12000,
+    "accept_rate": 0.734,
+    "train_contractors": 400,
+    "test_contractors": 100,
+    "test_offers": 2453,
     "contractors_in_both_sets": 0
   },
-  "chosen_model": "Logistic Regression",
-  "best_cv_model": "Random Forest",
-  "threshold": 0.88,
+  "features": [
+    "skill_overlap",
+    "distance_km",
+    "days_until_free",
+    "jobtype_match",
+    "is_emergency",
+    "rating",
+    "years_experience"
+  ],
+  "chosen_model": "Neural Network (PyTorch)",
+  "best_cv_model": "Neural Network (PyTorch)",
+  "tied_within_1se": [
+    "Random Forest",
+    "Gradient Boosting",
+    "Neural Network (PyTorch)"
+  ],
   "cv": {
     "Logistic Regression": {
-      "cv_roc_auc_mean": 0.829,
-      "cv_roc_auc_std": 0.014
+      "cv_roc_auc_mean": 0.8813,
+      "cv_roc_auc_std": 0.0082,
+      "cv_roc_auc_se": 0.0037,
+      "seconds": 0.1
     },
     "Random Forest": {
-      "cv_roc_auc_mean": 0.833,
-      "cv_roc_auc_std": 0.02
+      "cv_roc_auc_mean": 0.8882,
+      "cv_roc_auc_std": 0.0088,
+      "cv_roc_auc_se": 0.0039,
+      "seconds": 4.3
     },
     "Gradient Boosting": {
-      "cv_roc_auc_mean": 0.826,
-      "cv_roc_auc_std": 0.016
+      "cv_roc_auc_mean": 0.8891,
+      "cv_roc_auc_std": 0.0057,
+      "cv_roc_auc_se": 0.0025,
+      "seconds": 1.1
+    },
+    "Neural Network (PyTorch)": {
+      "cv_roc_auc_mean": 0.8893,
+      "cv_roc_auc_std": 0.0063,
+      "cv_roc_auc_se": 0.0028,
+      "seconds": 8.4
     }
   },
-  "test": {
-    "roc_auc": 0.822,
-    "avg_precision_rejections": 0.55,
-    "balanced_accuracy": 0.74,
-    "accuracy": 0.687,
-    "f1_accept": 0.783,
-    "recall_accept": 0.664,
-    "recall_reject": 0.815,
-    "brier": 0.097,
-    "confusion": {
-      "tn": 141,
-      "fp": 32,
-      "fn": 327,
-      "tp": 647
-    }
-  },
-  "calibration": [
-    {
-      "predicted": 0.491,
-      "observed": 0.539
-    },
-    {
-      "predicted": 0.798,
-      "observed": 0.848
-    },
-    {
-      "predicted": 0.911,
-      "observed": 0.943
-    },
-    {
-      "predicted": 0.96,
-      "observed": 0.944
-    },
-    {
-      "predicted": 0.984,
-      "observed": 0.974
-    }
-  ],
   "test_by_model": {
     "Logistic Regression": {
-      "roc_auc": 0.822,
-      "avg_precision_rejections": 0.55,
-      "balanced_accuracy": 0.74,
-      "accuracy": 0.687,
-      "f1_accept": 0.783,
-      "recall_accept": 0.664,
-      "recall_reject": 0.815,
-      "brier": 0.097,
+      "roc_auc": 0.882,
+      "avg_precision_rejections": 0.753,
+      "balanced_accuracy": 0.797,
+      "accuracy": 0.795,
+      "f1_accept": 0.85,
+      "recall_accept": 0.793,
+      "recall_reject": 0.801,
+      "brier": 0.117,
+      "threshold": 0.73,
       "confusion": {
-        "tn": 141,
-        "fp": 32,
-        "fn": 327,
-        "tp": 647
+        "tn": 524,
+        "fp": 130,
+        "fn": 372,
+        "tp": 1427
       }
     },
     "Random Forest": {
-      "roc_auc": 0.828,
-      "avg_precision_rejections": 0.565,
-      "balanced_accuracy": 0.75,
-      "accuracy": 0.724,
-      "f1_accept": 0.815,
-      "recall_accept": 0.714,
-      "recall_reject": 0.786,
-      "brier": 0.094,
+      "roc_auc": 0.887,
+      "avg_precision_rejections": 0.762,
+      "balanced_accuracy": 0.806,
+      "accuracy": 0.802,
+      "f1_accept": 0.856,
+      "recall_accept": 0.798,
+      "recall_reject": 0.813,
+      "brier": 0.116,
+      "threshold": 0.73,
       "confusion": {
-        "tn": 136,
-        "fp": 37,
-        "fn": 279,
-        "tp": 695
+        "tn": 532,
+        "fp": 122,
+        "fn": 363,
+        "tp": 1436
       }
     },
     "Gradient Boosting": {
-      "roc_auc": 0.83,
-      "avg_precision_rejections": 0.554,
-      "balanced_accuracy": 0.756,
-      "accuracy": 0.746,
-      "f1_accept": 0.832,
-      "recall_accept": 0.742,
-      "recall_reject": 0.769,
-      "brier": 0.095,
+      "roc_auc": 0.886,
+      "avg_precision_rejections": 0.76,
+      "balanced_accuracy": 0.807,
+      "accuracy": 0.818,
+      "f1_accept": 0.87,
+      "recall_accept": 0.83,
+      "recall_reject": 0.783,
+      "brier": 0.115,
+      "threshold": 0.7,
       "confusion": {
-        "tn": 133,
-        "fp": 40,
-        "fn": 251,
-        "tp": 723
+        "tn": 512,
+        "fp": 142,
+        "fn": 305,
+        "tp": 1494
+      }
+    },
+    "Neural Network (PyTorch)": {
+      "roc_auc": 0.89,
+      "avg_precision_rejections": 0.767,
+      "balanced_accuracy": 0.81,
+      "accuracy": 0.812,
+      "f1_accept": 0.864,
+      "recall_accept": 0.815,
+      "recall_reject": 0.804,
+      "brier": 0.113,
+      "threshold": 0.73,
+      "confusion": {
+        "tn": 526,
+        "fp": 128,
+        "fn": 333,
+        "tp": 1466
       }
     },
     "Baseline (always 'accept')": {
       "roc_auc": 0.5,
-      "avg_precision_rejections": 0.151,
+      "avg_precision_rejections": 0.267,
       "balanced_accuracy": 0.5,
-      "accuracy": 0.849,
-      "f1_accept": 0.918,
+      "accuracy": 0.733,
+      "f1_accept": 0.846,
       "recall_accept": 1.0,
       "recall_reject": 0.0,
-      "brier": 0.151,
+      "brier": 0.267,
+      "threshold": 0.5,
       "confusion": {
         "tn": 0,
-        "fp": 173,
+        "fp": 654,
         "fn": 0,
-        "tp": 974
+        "tp": 1799
       }
     }
   },
-  "features": [
-    "skill_overlap",
-    "same_location",
-    "jobtype_match",
-    "is_emergency",
-    "rating",
-    "available"
-  ]
+  "calibration": {
+    "Logistic Regression": [
+      {
+        "predicted": 0.164,
+        "observed": 0.156
+      },
+      {
+        "predicted": 0.441,
+        "observed": 0.458
+      },
+      {
+        "predicted": 0.651,
+        "observed": 0.659
+      },
+      {
+        "predicted": 0.809,
+        "observed": 0.799
+      },
+      {
+        "predicted": 0.89,
+        "observed": 0.885
+      },
+      {
+        "predicted": 0.938,
+        "observed": 0.941
+      },
+      {
+        "predicted": 0.973,
+        "observed": 0.977
+      },
+      {
+        "predicted": 0.991,
+        "observed": 0.993
+      }
+    ],
+    "Random Forest": [
+      {
+        "predicted": 0.234,
+        "observed": 0.147
+      },
+      {
+        "predicted": 0.496,
+        "observed": 0.451
+      },
+      {
+        "predicted": 0.669,
+        "observed": 0.641
+      },
+      {
+        "predicted": 0.794,
+        "observed": 0.824
+      },
+      {
+        "predicted": 0.87,
+        "observed": 0.892
+      },
+      {
+        "predicted": 0.914,
+        "observed": 0.954
+      },
+      {
+        "predicted": 0.955,
+        "observed": 0.968
+      },
+      {
+        "predicted": 0.982,
+        "observed": 0.993
+      }
+    ],
+    "Gradient Boosting": [
+      {
+        "predicted": 0.141,
+        "observed": 0.153
+      },
+      {
+        "predicted": 0.444,
+        "observed": 0.459
+      },
+      {
+        "predicted": 0.666,
+        "observed": 0.629
+      },
+      {
+        "predicted": 0.819,
+        "observed": 0.827
+      },
+      {
+        "predicted": 0.901,
+        "observed": 0.882
+      },
+      {
+        "predicted": 0.949,
+        "observed": 0.955
+      },
+      {
+        "predicted": 0.978,
+        "observed": 0.971
+      },
+      {
+        "predicted": 0.993,
+        "observed": 0.993
+      }
+    ],
+    "Neural Network (PyTorch)": [
+      {
+        "predicted": 0.144,
+        "observed": 0.147
+      },
+      {
+        "predicted": 0.424,
+        "observed": 0.433
+      },
+      {
+        "predicted": 0.668,
+        "observed": 0.647
+      },
+      {
+        "predicted": 0.813,
+        "observed": 0.821
+      },
+      {
+        "predicted": 0.894,
+        "observed": 0.905
+      },
+      {
+        "predicted": 0.942,
+        "observed": 0.945
+      },
+      {
+        "predicted": 0.971,
+        "observed": 0.98
+      },
+      {
+        "predicted": 0.99,
+        "observed": 0.99
+      }
+    ]
+  },
+  "final_thresholds": {
+    "Logistic Regression": 0.74,
+    "Random Forest": 0.73,
+    "Gradient Boosting": 0.75,
+    "Neural Network (PyTorch)": 0.76
+  },
+  "note": "Test metrics come from models trained on the training contractors only. The app uses the same model types refitted on all data."
 }

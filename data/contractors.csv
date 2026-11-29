@@ -1,0 +1,501 @@
+ContractorID,Name,Skills,Town,Latitude,Longitude,Rating,YearsExperience,JobTypesHandled,DaysUntilFree,HourlyRateEUR
+C0001,Thompson Plumbing (C0001),"plumbing, landscaping",Dundalk,53.9594,-6.419,4.03,16,maintenance,0,75
+C0002,Hughes Fencing (C0002),"fencing, plastering",Drogheda,53.6844,-6.34,5.0,35,repair,11,55
+C0003,Mahony Welding (C0003),"welding, painting, carpentry",Galway,53.2424,-9.139,5.0,25,"inspection, maintenance, installation, renovation",27,85
+C0004,Connolly Decking (C0004),"decking, plastering, carpentry, electrical",Drogheda,53.7761,-6.2921,4.46,15,installation,0,85
+C0005,O'Brien Roofing (C0005),"roofing, glazing, decking, plastering",Mullingar,53.539,-7.3973,3.69,18,"repair, installation",0,85
+C0006,Brennan Welding (C0006),"welding, electrical, tiling",Navan,53.6409,-6.7595,2.69,3,"repair, installation, inspection",21,70
+C0007,Quinn Bricklaying (C0007),"bricklaying, tiling, fencing, landscaping",Galway,53.3304,-9.1219,4.68,28,"maintenance, renovation, inspection, installation",26,85
+C0008,Flynn Flooring (C0008),"flooring, pest_control",Kilkenny,52.6243,-7.2352,3.97,30,renovation,22,75
+C0009,McLoughlin Welding (C0009),"welding, painting, hvac, masonry",Tullamore,53.3305,-7.4417,2.5,11,renovation,0,85
+C0010,Flynn Bricklaying (C0010),"bricklaying, glazing, roofing",Wexford,52.3871,-6.4455,4.84,35,"maintenance, renovation, emergency, repair",0,50
+C0011,McCarthy Carpentry (C0011),"carpentry, drywall",Longford,53.683,-7.8042,4.22,5,"emergency, inspection",14,50
+C0012,Flynn Hvac (C0012),"hvac, flooring, glazing",Longford,53.7218,-7.8452,4.18,29,emergency,0,75
+C0013,Burke Plumbing (C0013),"plumbing, carpentry, electrical",Limerick,52.6123,-8.6739,3.98,15,"repair, inspection, renovation, emergency",19,80
+C0014,O'Sullivan Drywall (C0014),"drywall, masonry, plastering",Sligo,54.2957,-8.5023,3.67,7,"installation, maintenance, inspection, renovation",0,60
+C0015,Kennedy Tiling (C0015),"tiling, plastering",Tullamore,53.2473,-7.5339,3.5,13,installation,28,75
+C0016,Moore Fencing (C0016),"fencing, plumbing",Cork,51.8585,-8.4782,3.51,6,"installation, maintenance",0,35
+C0017,Ryan Insulation (C0017),"insulation, hvac, masonry, drywall",Kilkenny,52.6636,-7.2372,3.84,10,"maintenance, renovation, installation",0,75
+C0018,O'Brien Cabinetry (C0018),"cabinetry, carpentry",Galway,53.2821,-9.0253,4.12,12,"installation, maintenance",19,50
+C0019,Brennan Pest Control (C0019),"pest_control, carpentry",Drogheda,53.7701,-6.4093,3.82,27,"repair, emergency, installation",0,85
+C0020,Thompson Welding (C0020),"welding, carpentry, plumbing, insulation, painting",Waterford,52.2249,-7.1524,2.96,5,"maintenance, repair, emergency",0,70
+C0021,Doyle Pest Control (C0021),"pest_control, cabinetry, plumbing, hvac",Mullingar,53.5727,-7.2945,3.88,7,"emergency, renovation",23,60
+C0022,Healy Cabinetry (C0022),"cabinetry, drywall, landscaping, electrical",Limerick,52.6546,-8.6669,3.47,6,emergency,21,55
+C0023,Gallagher Fencing (C0023),"fencing, masonry, pest_control, plumbing, painting",Galway,53.2762,-8.9966,4.34,5,"installation, repair",0,60
+C0024,O'Sullivan Glazing (C0024),"glazing, plastering",Longford,53.71,-7.789,3.59,16,"inspection, repair, renovation, maintenance",26,45
+C0025,Clarke Plumbing (C0025),"plumbing, roofing, welding, masonry, tiling",Longford,53.7723,-7.7353,4.4,18,"repair, installation",0,50
+C0026,Carroll Plastering (C0026),"plastering, flooring",Limerick,52.7075,-8.5427,4.78,22,"emergency, inspection, installation",27,75
+C0027,Byrne Painting (C0027),"painting, landscaping",Athlone,53.3769,-7.9525,2.5,12,"installation, inspection, maintenance",0,80
+C0028,Lynch Electrical (C0028),"electrical, masonry, plumbing, cabinetry",Limerick,52.6475,-8.7041,3.69,35,"inspection, emergency, maintenance",10,75
+C0029,Kennedy Welding (C0029),"welding, flooring, hvac, bricklaying, plastering",Waterford,52.2732,-7.1459,3.94,27,emergency,0,65
+C0030,Martin Insulation (C0030),"insulation, pest_control, decking, plastering",Tullamore,53.3091,-7.4061,3.93,33,"renovation, maintenance",0,85
+C0031,Martin Carpentry (C0031),"carpentry, tiling, hvac, decking",Dundalk,54.0224,-6.3566,3.89,13,"installation, inspection, repair, emergency",16,65
+C0032,Kennedy Plumbing (C0032),"plumbing, painting, masonry",Limerick,52.7003,-8.5914,3.99,15,"maintenance, inspection, repair, renovation",0,70
+C0033,McLoughlin Insulation (C0033),"insulation, cabinetry, masonry, pest_control",Dundalk,54.0392,-6.3437,3.71,11,"inspection, installation, repair",0,40
+C0034,Walsh Tiling (C0034),"tiling, landscaping, welding, fencing",Navan,53.6094,-6.7298,3.83,35,"renovation, repair",0,65
+C0035,Clarke Masonry (C0035),"masonry, electrical, plastering, pest_control, flooring",Athlone,53.4211,-7.861,4.04,2,"installation, renovation, repair",0,55
+C0036,McCarthy Plumbing (C0036),"plumbing, flooring, welding, decking, roofing",Kilkenny,52.7118,-7.2387,3.57,30,"inspection, renovation, maintenance, installation",5,70
+C0037,Clarke Landscaping (C0037),"landscaping, flooring",Galway,53.2441,-8.9756,4.15,21,"emergency, maintenance, installation, inspection",2,60
+C0038,Lynch Electrical (C0038),"electrical, plumbing",Limerick,52.7045,-8.6049,4.36,16,"repair, installation",19,50
+C0039,Daly Glazing (C0039),"glazing, roofing, painting, decking",Sligo,54.2857,-8.4027,4.1,20,"installation, repair, maintenance, emergency",21,50
+C0040,Farrell Pest Control (C0040),"pest_control, painting, electrical, glazing",Cork,51.9179,-8.5532,4.53,35,"maintenance, installation, inspection",0,60
+C0041,Duffy Bricklaying (C0041),"bricklaying, masonry, roofing, cabinetry, landscaping",Dundalk,53.9812,-6.3416,4.54,35,emergency,8,70
+C0042,Murray Welding (C0042),"welding, plumbing, drywall, pest_control, roofing",Drogheda,53.7005,-6.3996,3.75,32,"inspection, emergency, maintenance",0,50
+C0043,Maguire Masonry (C0043),"masonry, drywall, fencing",Cork,51.8923,-8.5625,3.59,16,"repair, installation, renovation",0,80
+C0044,Brown Fencing (C0044),"fencing, cabinetry, glazing, masonry, welding",Athlone,53.3964,-7.9854,3.35,23,renovation,0,40
+C0045,Flynn Plastering (C0045),"plastering, pest_control, drywall",Navan,53.6644,-6.5949,3.7,18,"emergency, repair",0,55
+C0046,McCarthy Landscaping (C0046),"landscaping, electrical, decking",Dublin,53.3663,-6.2148,2.5,19,maintenance,16,70
+C0047,O'Brien Roofing (C0047),"roofing, electrical, landscaping, drywall",Sligo,54.2858,-8.4425,3.88,8,"repair, inspection",3,50
+C0048,Daly Pest Control (C0048),"pest_control, tiling, cabinetry, flooring, insulation",Cork,51.9417,-8.3874,3.77,29,"inspection, renovation, maintenance",24,40
+C0049,O'Connor Plastering (C0049),"plastering, landscaping, carpentry",Tullamore,53.2142,-7.4978,3.77,11,"emergency, maintenance, repair, installation",23,70
+C0050,Doyle Landscaping (C0050),"landscaping, decking, plastering",Cork,51.9038,-8.449,4.94,28,"repair, maintenance, inspection",0,55
+C0051,Maguire Insulation (C0051),"insulation, painting, pest_control, hvac",Drogheda,53.7104,-6.3385,4.79,26,"renovation, emergency, inspection, maintenance",0,85
+C0052,Kennedy Landscaping (C0052),"landscaping, decking",Mullingar,53.5224,-7.3108,3.26,3,"repair, inspection, installation",16,40
+C0053,Connolly Masonry (C0053),"masonry, welding, decking, painting",Sligo,54.2961,-8.494,3.32,11,installation,0,55
+C0054,Thompson Flooring (C0054),"flooring, cabinetry",Athlone,53.4193,-8.0209,4.17,1,"inspection, installation, renovation",7,55
+C0055,Moore Hvac (C0055),"hvac, insulation, drywall",Wexford,52.3621,-6.4974,4.4,8,inspection,0,50
+C0056,Maguire Insulation (C0056),"insulation, painting",Mullingar,53.5778,-7.3756,3.84,10,"installation, renovation, inspection",0,75
+C0057,Carroll Plastering (C0057),"plastering, cabinetry, bricklaying, carpentry, landscaping",Galway,53.3092,-9.0959,3.69,27,"inspection, renovation, installation",15,75
+C0058,Brennan Welding (C0058),"welding, fencing, decking, flooring",Sligo,54.321,-8.3896,5.0,30,"inspection, installation",0,65
+C0059,Duffy Drywall (C0059),"drywall, flooring, decking, bricklaying",Dublin,53.3296,-6.3322,4.64,32,"maintenance, inspection, installation, renovation",14,85
+C0060,Boyle Drywall (C0060),"drywall, landscaping",Galway,53.2938,-9.0298,4.0,22,"renovation, inspection, installation",21,70
+C0061,Quinn Pest Control (C0061),"pest_control, carpentry",Mullingar,53.5555,-7.35,3.04,16,renovation,4,70
+C0062,Collins Plumbing (C0062),"plumbing, electrical, welding, decking",Galway,53.2557,-9.1206,3.06,19,"inspection, repair, renovation, maintenance",0,65
+C0063,McLoughlin Drywall (C0063),"drywall, decking, bricklaying",Drogheda,53.7379,-6.2843,3.44,15,"emergency, inspection, repair, maintenance",0,60
+C0064,Clarke Masonry (C0064),"masonry, landscaping, insulation, hvac",Drogheda,53.7603,-6.4269,3.89,13,"inspection, emergency, renovation, installation",0,85
+C0065,Collins Plumbing (C0065),"plumbing, decking, electrical, drywall",Kilkenny,52.6204,-7.3006,4.03,19,"renovation, repair, maintenance",21,35
+C0066,Brennan Electrical (C0066),"electrical, decking, glazing, bricklaying, carpentry",Waterford,52.289,-7.1685,3.58,19,"inspection, emergency",0,55
+C0067,O'Brien Landscaping (C0067),"landscaping, drywall, hvac",Mullingar,53.4828,-7.2541,4.27,22,"inspection, emergency, maintenance, repair",0,75
+C0068,Martin Glazing (C0068),"glazing, landscaping, flooring, pest_control, painting",Cork,51.8415,-8.4064,3.27,15,"inspection, repair, maintenance",15,55
+C0069,Thompson Painting (C0069),"painting, bricklaying, electrical, fencing, hvac",Dundalk,53.9653,-6.4132,4.66,32,"inspection, repair, installation, emergency",0,70
+C0070,Moore Landscaping (C0070),"landscaping, electrical, glazing, plastering, insulation",Drogheda,53.7606,-6.4282,4.54,29,"inspection, emergency, maintenance",0,50
+C0071,Murray Carpentry (C0071),"carpentry, plastering, plumbing, electrical, welding",Cork,51.8467,-8.4279,4.84,16,"inspection, repair",8,60
+C0072,McCarthy Pest Control (C0072),"pest_control, plumbing, landscaping",Tullamore,53.2787,-7.4352,3.63,10,renovation,5,35
+C0073,Hughes Decking (C0073),"decking, welding, plumbing",Athlone,53.427,-7.8965,3.73,12,"installation, emergency, maintenance, repair",0,80
+C0074,Farrell Insulation (C0074),"insulation, plumbing, electrical, drywall",Dublin,53.3721,-6.2621,4.47,26,"maintenance, renovation, emergency, installation",0,45
+C0075,Doyle Flooring (C0075),"flooring, cabinetry, hvac, insulation",Waterford,52.3016,-7.0829,4.19,33,"installation, renovation",14,60
+C0076,McLoughlin Flooring (C0076),"flooring, masonry, painting, welding, decking",Mullingar,53.5108,-7.4006,3.88,21,"maintenance, renovation, inspection, installation",0,60
+C0077,Farrell Fencing (C0077),"fencing, electrical, pest_control",Tullamore,53.3181,-7.4491,3.79,22,"inspection, emergency, renovation",0,75
+C0078,Callaghan Drywall (C0078),"drywall, tiling, painting",Limerick,52.6479,-8.5794,3.59,23,"installation, inspection",27,80
+C0079,Daly Pest Control (C0079),"pest_control, landscaping",Drogheda,53.7685,-6.3829,3.82,2,"repair, inspection",3,45
+C0080,Clarke Carpentry (C0080),"carpentry, cabinetry",Navan,53.6432,-6.71,4.6,14,"emergency, renovation, maintenance",5,45
+C0081,Fitzgerald Carpentry (C0081),"carpentry, landscaping",Tullamore,53.2636,-7.5401,3.94,29,emergency,0,55
+C0082,Murphy Cabinetry (C0082),"cabinetry, hvac, electrical, tiling, flooring",Dundalk,53.9735,-6.3247,2.98,4,"emergency, renovation",0,35
+C0083,Farrell Roofing (C0083),"roofing, bricklaying, flooring, tiling, glazing",Sligo,54.2188,-8.4003,2.83,5,"inspection, installation, renovation",14,55
+C0084,Farrell Plumbing (C0084),"plumbing, welding, roofing, insulation, glazing",Cork,51.9398,-8.5218,4.13,6,"inspection, maintenance, installation, repair",8,60
+C0085,Collins Carpentry (C0085),"carpentry, cabinetry, painting",Tullamore,53.256,-7.4064,3.23,34,"repair, maintenance",0,50
+C0086,O'Donnell Carpentry (C0086),"carpentry, roofing, drywall",Galway,53.3019,-9.066,4.23,30,"renovation, emergency, repair",0,70
+C0087,Byrne Landscaping (C0087),"landscaping, decking, electrical, glazing",Sligo,54.2234,-8.4164,4.94,33,renovation,28,40
+C0088,Brennan Insulation (C0088),"insulation, decking, fencing, electrical, pest_control",Drogheda,53.7305,-6.3559,4.07,13,installation,0,60
+C0089,Fitzgerald Cabinetry (C0089),"cabinetry, roofing",Navan,53.6557,-6.6616,3.5,3,"emergency, renovation, installation",0,60
+C0090,O'Sullivan Welding (C0090),"welding, carpentry",Dundalk,54.016,-6.4253,4.65,22,"renovation, inspection, repair",0,80
+C0091,Daly Glazing (C0091),"glazing, hvac, flooring",Dundalk,54.0161,-6.3791,2.6,9,"repair, inspection, maintenance",14,75
+C0092,Murray Glazing (C0092),"glazing, hvac",Athlone,53.4049,-7.8928,3.03,12,"repair, renovation",0,55
+C0093,Boyle Cabinetry (C0093),"cabinetry, fencing",Mullingar,53.4816,-7.3603,4.9,34,"repair, inspection",6,70
+C0094,Thompson Glazing (C0094),"glazing, tiling, insulation, hvac, fencing",Dublin,53.3185,-6.1765,3.97,15,"repair, emergency, installation, renovation",25,65
+C0095,O'Sullivan Roofing (C0095),"roofing, plastering, bricklaying, landscaping, electrical",Wexford,52.3623,-6.4604,4.82,31,emergency,0,45
+C0096,Collins Cabinetry (C0096),"cabinetry, bricklaying, masonry, carpentry, tiling",Waterford,52.311,-7.1254,3.77,29,"inspection, emergency, repair, installation",12,50
+C0097,McCarthy Painting (C0097),"painting, welding, bricklaying, fencing",Dublin,53.3809,-6.2659,3.25,3,maintenance,0,50
+C0098,Connolly Fencing (C0098),"fencing, cabinetry, masonry",Mullingar,53.4944,-7.4062,4.65,8,"installation, inspection",0,40
+C0099,Collins Pest Control (C0099),"pest_control, fencing, plumbing, cabinetry, tiling",Mullingar,53.4948,-7.3531,3.69,10,inspection,3,75
+C0100,Healy Flooring (C0100),"flooring, drywall",Wexford,52.3233,-6.4861,3.52,3,emergency,12,50
+C0101,Kennedy Decking (C0101),"decking, welding",Navan,53.6924,-6.6482,4.33,9,"renovation, repair, inspection, maintenance",15,35
+C0102,Daly Electrical (C0102),"electrical, plastering, pest_control",Waterford,52.2611,-7.0221,4.22,21,"emergency, maintenance, repair, installation",0,35
+C0103,Clarke Landscaping (C0103),"landscaping, painting, glazing, masonry",Mullingar,53.5066,-7.3945,4.13,26,"emergency, inspection, renovation, maintenance",3,65
+C0104,Walsh Fencing (C0104),"fencing, hvac, welding",Drogheda,53.6973,-6.3929,2.5,7,"inspection, installation, repair, emergency",0,70
+C0105,Nolan Pest Control (C0105),"pest_control, masonry, landscaping, electrical",Dublin,53.3859,-6.228,3.28,5,repair,22,70
+C0106,Clarke Carpentry (C0106),"carpentry, tiling, glazing",Dublin,53.4037,-6.3445,3.63,24,"renovation, installation",12,70
+C0107,Carroll Decking (C0107),"decking, bricklaying",Tullamore,53.2439,-7.5585,4.1,34,"installation, inspection",0,75
+C0108,Lynch Landscaping (C0108),"landscaping, insulation, plastering, hvac",Cork,51.8532,-8.4121,4.71,32,"repair, installation, maintenance, emergency",11,85
+C0109,Healy Fencing (C0109),"fencing, pest_control",Athlone,53.3848,-7.9656,4.8,19,"maintenance, repair",8,70
+C0110,Boyle Fencing (C0110),"fencing, decking, glazing, insulation",Dublin,53.3959,-6.3385,2.99,9,"renovation, installation, inspection, repair",3,45
+C0111,Callaghan Insulation (C0111),"insulation, pest_control",Athlone,53.4407,-7.9979,3.79,34,"installation, inspection",2,40
+C0112,Quinn Hvac (C0112),"hvac, roofing, decking",Wexford,52.3184,-6.3839,4.96,21,"maintenance, emergency, repair",18,55
+C0113,O'Connor Pest Control (C0113),"pest_control, fencing, carpentry, cabinetry",Galway,53.2897,-9.0171,3.12,11,"inspection, maintenance, renovation",0,85
+C0114,Healy Plastering (C0114),"plastering, decking, masonry, plumbing",Tullamore,53.2794,-7.4634,3.96,32,"installation, repair, renovation",0,40
+C0115,Mahony Roofing (C0115),"roofing, insulation",Navan,53.61,-6.6163,3.84,27,"renovation, emergency, installation",0,60
+C0116,Doyle Welding (C0116),"welding, tiling",Wexford,52.309,-6.5087,4.34,30,maintenance,0,65
+C0117,Maguire Tiling (C0117),"tiling, roofing, welding, fencing, plastering",Mullingar,53.5714,-7.3386,3.07,11,installation,0,50
+C0118,Connolly Electrical (C0118),"electrical, pest_control, hvac, drywall",Limerick,52.6682,-8.5642,4.34,31,"repair, emergency, inspection, renovation",0,65
+C0119,Callaghan Glazing (C0119),"glazing, fencing, hvac",Dublin,53.3234,-6.1723,3.1,5,repair,13,60
+C0120,Johnston Fencing (C0120),"fencing, glazing, bricklaying, plastering",Tullamore,53.2739,-7.5707,4.78,33,"renovation, emergency",17,70
+C0121,Daly Welding (C0121),"welding, pest_control, roofing",Galway,53.2819,-9.0555,5.0,26,"renovation, inspection, emergency, repair",12,60
+C0122,Healy Masonry (C0122),"masonry, decking",Dundalk,53.9522,-6.4095,3.95,20,"renovation, maintenance",6,75
+C0123,Hughes Bricklaying (C0123),"bricklaying, tiling, electrical, painting, plastering",Dundalk,54.0319,-6.421,2.93,2,"renovation, maintenance, repair, emergency",0,60
+C0124,Burke Cabinetry (C0124),"cabinetry, flooring, welding, roofing, insulation",Dundalk,54.0146,-6.3732,4.66,35,"inspection, installation, repair",9,75
+C0125,Carroll Hvac (C0125),"hvac, pest_control, plastering",Waterford,52.2338,-7.0969,4.15,32,"installation, emergency, repair, renovation",0,40
+C0126,McCarthy Landscaping (C0126),"landscaping, drywall, plastering, fencing, pest_control",Athlone,53.377,-7.8973,4.4,18,"repair, maintenance",17,50
+C0127,McCarthy Electrical (C0127),"electrical, painting, masonry",Dundalk,53.9496,-6.3958,4.01,22,"installation, renovation",0,50
+C0128,Thompson Welding (C0128),"welding, hvac, electrical, carpentry",Tullamore,53.3025,-7.4258,3.6,15,repair,0,45
+C0129,Connolly Flooring (C0129),"flooring, drywall",Longford,53.7728,-7.8881,5.0,12,emergency,0,85
+C0130,Burke Bricklaying (C0130),"bricklaying, cabinetry, insulation, landscaping, plastering",Wexford,52.2964,-6.4707,3.09,8,"renovation, repair, maintenance",26,55
+C0131,O'Sullivan Roofing (C0131),"roofing, flooring, masonry",Drogheda,53.6801,-6.4208,4.13,33,"repair, maintenance, emergency",0,70
+C0132,Moore Welding (C0132),"welding, hvac, plumbing, landscaping",Tullamore,53.2214,-7.5576,4.61,24,"repair, installation, emergency",21,55
+C0133,Campbell Tiling (C0133),"tiling, bricklaying, drywall",Athlone,53.4138,-7.9318,2.5,10,"inspection, repair, renovation, emergency",28,40
+C0134,Lynch Cabinetry (C0134),"cabinetry, glazing, carpentry, painting, electrical",Wexford,52.3456,-6.5263,4.85,33,"inspection, installation, maintenance",23,80
+C0135,Brown Cabinetry (C0135),"cabinetry, insulation",Sligo,54.2843,-8.4655,2.89,4,"renovation, maintenance, installation",0,35
+C0136,Collins Decking (C0136),"decking, carpentry, electrical",Navan,53.6768,-6.674,4.43,28,maintenance,16,35
+C0137,Clarke Roofing (C0137),"roofing, bricklaying, masonry, glazing, flooring",Waterford,52.2089,-7.0266,5.0,29,"renovation, emergency",0,75
+C0138,Brown Tiling (C0138),"tiling, plumbing, decking",Kilkenny,52.6749,-7.2368,3.12,20,"repair, renovation, installation, inspection",0,50
+C0139,Mahony Electrical (C0139),"electrical, masonry",Longford,53.6716,-7.7822,3.47,2,repair,13,70
+C0140,Quinn Electrical (C0140),"electrical, bricklaying, cabinetry",Limerick,52.7017,-8.585,4.17,19,"inspection, renovation, emergency",0,45
+C0141,Kennedy Masonry (C0141),"masonry, hvac, landscaping",Dundalk,54.0241,-6.418,2.83,4,"maintenance, emergency, installation, inspection",0,65
+C0142,Martin Hvac (C0142),"hvac, flooring, roofing",Kilkenny,52.623,-7.2942,4.19,35,"installation, maintenance",14,75
+C0143,Fitzgerald Flooring (C0143),"flooring, tiling, landscaping",Wexford,52.3786,-6.5367,3.71,14,"maintenance, emergency",0,80
+C0144,Martin Carpentry (C0144),"carpentry, plastering",Drogheda,53.683,-6.2828,4.02,14,"maintenance, repair, inspection",4,70
+C0145,Clarke Pest Control (C0145),"pest_control, plastering, flooring",Longford,53.7236,-7.773,2.98,16,"emergency, renovation, installation",0,70
+C0146,O'Donnell Plastering (C0146),"plastering, glazing, welding, masonry",Tullamore,53.3176,-7.4455,3.18,3,emergency,19,80
+C0147,Callaghan Hvac (C0147),"hvac, bricklaying, plastering, welding, tiling",Navan,53.6714,-6.6481,3.78,25,"installation, renovation, inspection",0,60
+C0148,Ryan Fencing (C0148),"fencing, drywall, roofing",Galway,53.2736,-8.9958,4.27,35,renovation,0,35
+C0149,Ryan Tiling (C0149),"tiling, carpentry, bricklaying",Kilkenny,52.6682,-7.2148,3.55,1,"renovation, installation, maintenance, inspection",0,65
+C0150,Connolly Cabinetry (C0150),"cabinetry, landscaping",Dublin,53.2919,-6.2039,5.0,35,"repair, maintenance, inspection, emergency",0,50
+C0151,Moore Glazing (C0151),"glazing, landscaping, flooring, carpentry",Drogheda,53.7767,-6.4054,4.71,24,renovation,21,35
+C0152,O'Connor Flooring (C0152),"flooring, pest_control, fencing, drywall, electrical",Cork,51.8484,-8.4134,3.28,1,"inspection, maintenance, renovation",0,80
+C0153,Murray Electrical (C0153),"electrical, carpentry, landscaping, pest_control",Sligo,54.287,-8.4307,4.19,12,"maintenance, emergency, repair, inspection",0,65
+C0154,Ryan Flooring (C0154),"flooring, bricklaying, carpentry, cabinetry",Dundalk,53.9607,-6.4531,3.88,23,emergency,20,80
+C0155,Farrell Plumbing (C0155),"plumbing, landscaping, insulation, drywall",Kilkenny,52.6164,-7.2293,3.04,15,"maintenance, inspection, emergency, renovation",3,55
+C0156,Murphy Bricklaying (C0156),"bricklaying, flooring, welding, glazing, painting",Galway,53.3239,-9.0667,4.61,6,"maintenance, repair, renovation",0,70
+C0157,Hughes Painting (C0157),"painting, plumbing, carpentry, glazing, fencing",Wexford,52.3234,-6.5381,4.09,21,"inspection, renovation",0,65
+C0158,Gallagher Landscaping (C0158),"landscaping, hvac, pest_control",Galway,53.2183,-9.0686,4.29,32,"emergency, installation, maintenance, repair",0,50
+C0159,Boyle Pest Control (C0159),"pest_control, plastering, insulation, painting, bricklaying",Navan,53.6384,-6.6162,4.55,20,"emergency, installation, repair, inspection",0,50
+C0160,O'Donnell Roofing (C0160),"roofing, flooring, welding, hvac",Sligo,54.3104,-8.5074,4.38,32,"installation, emergency, maintenance",7,80
+C0161,O'Brien Fencing (C0161),"fencing, plumbing, insulation",Wexford,52.3752,-6.4101,3.4,14,"renovation, installation, repair, emergency",0,55
+C0162,Mahony Masonry (C0162),"masonry, flooring, carpentry",Dundalk,54.0065,-6.4228,4.44,29,"inspection, maintenance, emergency, installation",18,80
+C0163,O'Donnell Painting (C0163),"painting, tiling",Dundalk,54.067,-6.373,4.47,23,"emergency, installation, maintenance, inspection",0,50
+C0164,Duffy Insulation (C0164),"insulation, glazing, flooring",Wexford,52.3598,-6.5262,4.96,30,installation,0,65
+C0165,Murray Painting (C0165),"painting, bricklaying",Longford,53.7301,-7.8271,3.86,23,installation,15,60
+C0166,O'Connor Electrical (C0166),"electrical, painting, plumbing, welding",Cork,51.9501,-8.4323,4.17,7,"inspection, repair",0,65
+C0167,Lynch Flooring (C0167),"flooring, roofing, decking",Sligo,54.2705,-8.4888,3.53,28,renovation,0,55
+C0168,Kennedy Decking (C0168),"decking, painting",Tullamore,53.2578,-7.5434,5.0,35,emergency,16,75
+C0169,Kennedy Pest Control (C0169),"pest_control, flooring, decking, painting",Dundalk,54.0466,-6.3678,3.73,23,"inspection, renovation, maintenance",11,40
+C0170,Clarke Painting (C0170),"painting, roofing, glazing, bricklaying",Limerick,52.654,-8.6919,4.88,33,"installation, repair, renovation, emergency",0,85
+C0171,Fitzgerald Fencing (C0171),"fencing, roofing, drywall",Longford,53.7419,-7.734,4.27,19,installation,0,65
+C0172,Walsh Masonry (C0172),"masonry, drywall, pest_control, insulation, decking",Wexford,52.3447,-6.41,4.1,11,"emergency, maintenance",0,75
+C0173,Thompson Insulation (C0173),"insulation, decking, drywall",Waterford,52.2981,-7.1341,4.6,33,renovation,0,50
+C0174,Fitzgerald Tiling (C0174),"tiling, hvac",Kilkenny,52.6256,-7.1796,3.67,3,installation,4,50
+C0175,O'Donnell Pest Control (C0175),"pest_control, masonry, roofing, bricklaying",Limerick,52.6459,-8.6661,4.21,14,"emergency, renovation",0,55
+C0176,Carroll Bricklaying (C0176),"bricklaying, masonry",Mullingar,53.5699,-7.4053,2.6,4,"repair, renovation",27,50
+C0177,Walsh Drywall (C0177),"drywall, bricklaying, landscaping, masonry, flooring",Tullamore,53.2622,-7.4439,5.0,29,"installation, renovation, emergency",28,40
+C0178,Murray Glazing (C0178),"glazing, carpentry, fencing, flooring, plastering",Navan,53.6522,-6.7133,4.69,28,"emergency, inspection, repair",16,60
+C0179,O'Connor Electrical (C0179),"electrical, painting",Longford,53.7206,-7.8897,5.0,30,"repair, renovation, emergency, maintenance",29,55
+C0180,Johnston Landscaping (C0180),"landscaping, carpentry, glazing, roofing",Cork,51.9136,-8.4349,3.65,4,"installation, maintenance",1,50
+C0181,Murphy Bricklaying (C0181),"bricklaying, decking",Sligo,54.3001,-8.419,3.26,15,"renovation, repair, installation, maintenance",0,40
+C0182,Daly Painting (C0182),"painting, welding",Navan,53.6093,-6.6322,4.05,24,"renovation, repair",0,80
+C0183,Fitzgerald Insulation (C0183),"insulation, glazing, plastering",Dublin,53.393,-6.3347,4.37,10,repair,19,65
+C0184,Callaghan Welding (C0184),"welding, bricklaying, tiling, landscaping, carpentry",Athlone,53.436,-7.9009,3.51,16,"renovation, maintenance, emergency",0,80
+C0185,Maguire Flooring (C0185),"flooring, hvac, electrical",Wexford,52.3535,-6.5405,3.61,16,emergency,5,65
+C0186,Duffy Glazing (C0186),"glazing, fencing, roofing, drywall, carpentry",Mullingar,53.474,-7.3809,3.47,2,maintenance,13,75
+C0187,Murray Masonry (C0187),"masonry, flooring, carpentry, bricklaying, landscaping",Waterford,52.3162,-7.1721,3.34,6,"installation, inspection, maintenance",0,65
+C0188,Doyle Electrical (C0188),"electrical, tiling, carpentry",Navan,53.6472,-6.6618,4.85,28,"renovation, repair, maintenance",0,45
+C0189,McLoughlin Roofing (C0189),"roofing, drywall",Navan,53.6128,-6.7486,3.14,23,"renovation, maintenance, inspection",0,65
+C0190,Maguire Landscaping (C0190),"landscaping, decking",Waterford,52.2539,-7.1353,3.41,5,"inspection, repair, emergency, maintenance",0,40
+C0191,Moore Tiling (C0191),"tiling, cabinetry",Longford,53.6731,-7.8243,4.48,1,"repair, maintenance",30,85
+C0192,Carroll Welding (C0192),"welding, tiling, masonry",Kilkenny,52.6932,-7.2319,4.33,21,inspection,2,45
+C0193,Daly Flooring (C0193),"flooring, carpentry",Limerick,52.6431,-8.6171,4.93,30,emergency,0,80
+C0194,Lynch Pest Control (C0194),"pest_control, tiling, insulation, glazing",Tullamore,53.3018,-7.4805,3.65,32,"repair, maintenance",1,50
+C0195,Moore Plumbing (C0195),"plumbing, welding, pest_control, flooring",Wexford,52.3273,-6.3803,4.54,20,"renovation, emergency",0,50
+C0196,O'Brien Glazing (C0196),"glazing, insulation, carpentry, painting, bricklaying",Longford,53.7386,-7.8786,4.59,26,"repair, emergency",0,60
+C0197,Duffy Welding (C0197),"welding, pest_control, insulation, landscaping, tiling",Longford,53.6807,-7.8708,3.83,5,"installation, emergency, renovation, maintenance",0,50
+C0198,Daly Insulation (C0198),"insulation, landscaping, painting, carpentry",Sligo,54.3158,-8.4407,3.63,11,repair,11,45
+C0199,Kennedy Glazing (C0199),"glazing, flooring, cabinetry",Cork,51.8422,-8.4928,3.33,4,"inspection, renovation, repair, maintenance",0,45
+C0200,Lynch Electrical (C0200),"electrical, tiling",Cork,51.9373,-8.4986,3.29,9,inspection,30,40
+C0201,Burke Plastering (C0201),"plastering, insulation",Dublin,53.3045,-6.1807,4.56,9,repair,14,65
+C0202,Collins Flooring (C0202),"flooring, masonry",Sligo,54.2424,-8.5324,4.34,12,"installation, repair, maintenance",20,50
+C0203,Hughes Drywall (C0203),"drywall, masonry, fencing, pest_control",Dundalk,53.9729,-6.3357,3.98,4,"renovation, inspection",13,60
+C0204,Kennedy Glazing (C0204),"glazing, decking, cabinetry, welding, flooring",Sligo,54.2197,-8.4586,4.22,18,emergency,0,70
+C0205,Ryan Decking (C0205),"decking, tiling, roofing, painting",Wexford,52.3686,-6.3827,3.64,16,"emergency, repair, inspection, maintenance",26,60
+C0206,O'Donnell Glazing (C0206),"glazing, decking",Longford,53.7814,-7.7392,3.34,10,"inspection, emergency, repair, installation",0,35
+C0207,McCarthy Plumbing (C0207),"plumbing, cabinetry, drywall",Limerick,52.6447,-8.6848,3.06,1,"maintenance, renovation, repair",30,45
+C0208,Campbell Cabinetry (C0208),"cabinetry, glazing",Tullamore,53.2984,-7.4597,4.21,5,emergency,0,45
+C0209,Connolly Drywall (C0209),"drywall, welding, roofing, glazing, tiling",Galway,53.226,-9.0156,3.11,12,"inspection, maintenance, repair, emergency",0,80
+C0210,O'Brien Drywall (C0210),"drywall, bricklaying",Limerick,52.6324,-8.5399,4.68,22,"renovation, maintenance",22,85
+C0211,O'Sullivan Insulation (C0211),"insulation, plumbing, landscaping, plastering",Navan,53.6792,-6.7627,3.7,16,"renovation, installation, repair, inspection",0,65
+C0212,Byrne Painting (C0212),"painting, drywall, tiling, roofing, insulation",Athlone,53.3993,-7.9733,3.07,5,maintenance,0,65
+C0213,Martin Fencing (C0213),"fencing, carpentry",Galway,53.2952,-9.0692,3.43,22,"inspection, installation",0,40
+C0214,McLoughlin Plastering (C0214),"plastering, masonry, fencing",Athlone,53.4432,-7.9772,4.03,35,maintenance,0,75
+C0215,Mahony Bricklaying (C0215),"bricklaying, electrical, glazing, plumbing, masonry",Mullingar,53.5235,-7.4106,3.36,6,"repair, emergency",16,40
+C0216,Campbell Drywall (C0216),"drywall, pest_control, landscaping, carpentry, flooring",Waterford,52.3056,-7.1336,4.54,12,"maintenance, emergency, installation, repair",0,55
+C0217,Hughes Bricklaying (C0217),"bricklaying, painting",Drogheda,53.7744,-6.3399,3.09,6,installation,14,75
+C0218,Byrne Decking (C0218),"decking, tiling, drywall, hvac, carpentry",Dundalk,54.0093,-6.3328,3.31,26,"maintenance, installation",0,45
+C0219,Healy Bricklaying (C0219),"bricklaying, electrical, masonry",Limerick,52.6215,-8.6096,4.17,6,"renovation, maintenance, inspection",0,65
+C0220,Hughes Landscaping (C0220),"landscaping, cabinetry, insulation, plumbing",Wexford,52.2904,-6.5264,4.38,34,maintenance,4,55
+C0221,Gallagher Masonry (C0221),"masonry, landscaping, flooring, drywall",Mullingar,53.5401,-7.3056,4.76,31,"maintenance, installation, emergency, inspection",0,70
+C0222,Carroll Glazing (C0222),"glazing, plumbing, welding, hvac",Longford,53.7687,-7.7353,4.1,20,repair,0,70
+C0223,Maguire Landscaping (C0223),"landscaping, masonry, carpentry, plastering",Tullamore,53.305,-7.4228,4.52,29,inspection,3,55
+C0224,Ryan Bricklaying (C0224),"bricklaying, cabinetry, plumbing, roofing, plastering",Navan,53.6227,-6.6892,4.79,13,"renovation, repair, emergency",0,70
+C0225,Duffy Painting (C0225),"painting, plumbing, tiling, glazing, drywall",Wexford,52.3431,-6.4913,4.76,29,"renovation, maintenance, emergency",0,35
+C0226,Hughes Tiling (C0226),"tiling, pest_control, plastering",Galway,53.2723,-8.9912,4.94,18,installation,21,45
+C0227,Carroll Tiling (C0227),"tiling, landscaping",Drogheda,53.7088,-6.3783,3.8,20,"installation, emergency, repair",0,85
+C0228,Daly Decking (C0228),"decking, painting, plumbing, cabinetry, glazing",Wexford,52.359,-6.4666,3.13,19,"emergency, renovation, inspection",0,85
+C0229,Mahony Bricklaying (C0229),"bricklaying, cabinetry, tiling",Waterford,52.2478,-7.1426,3.86,4,"renovation, maintenance",10,55
+C0230,Thompson Flooring (C0230),"flooring, pest_control, electrical, plastering, welding",Longford,53.7442,-7.8042,2.92,15,"inspection, emergency, repair",29,75
+C0231,Walsh Painting (C0231),"painting, drywall, bricklaying, landscaping",Galway,53.2374,-9.1066,4.87,12,"installation, emergency, inspection",0,55
+C0232,Martin Drywall (C0232),"drywall, electrical",Sligo,54.3233,-8.476,3.16,5,"inspection, emergency, installation, maintenance",5,45
+C0233,Walsh Masonry (C0233),"masonry, decking, insulation, bricklaying",Limerick,52.6623,-8.6031,4.26,21,"emergency, maintenance",0,55
+C0234,McCarthy Decking (C0234),"decking, roofing, drywall",Limerick,52.6775,-8.6027,3.32,6,"installation, renovation, inspection, maintenance",0,50
+C0235,Moore Plumbing (C0235),"plumbing, welding, cabinetry, plastering",Navan,53.62,-6.6135,3.12,2,"repair, maintenance, installation",0,55
+C0236,Brown Electrical (C0236),"electrical, hvac",Galway,53.298,-9.0395,3.28,19,"installation, repair, emergency",16,60
+C0237,Murray Roofing (C0237),"roofing, flooring, plumbing",Tullamore,53.302,-7.4728,4.11,15,"maintenance, emergency",26,35
+C0238,Ryan Fencing (C0238),"fencing, electrical, decking, painting",Kilkenny,52.6769,-7.2598,5.0,2,"maintenance, inspection, emergency, repair",7,85
+C0239,Mahony Hvac (C0239),"hvac, masonry",Dundalk,54.0331,-6.4195,3.38,7,inspection,4,55
+C0240,McLoughlin Drywall (C0240),"drywall, plastering",Cork,51.9383,-8.3904,3.42,13,"renovation, installation, emergency",0,75
+C0241,Doyle Drywall (C0241),"drywall, welding, tiling",Sligo,54.3168,-8.4457,3.67,1,"maintenance, inspection",0,40
+C0242,Ryan Tiling (C0242),"tiling, insulation, hvac, landscaping",Longford,53.6796,-7.8584,4.32,30,emergency,0,85
+C0243,Boyle Painting (C0243),"painting, pest_control, electrical, plumbing, bricklaying",Athlone,53.3961,-7.8987,3.18,11,"emergency, repair, maintenance",0,70
+C0244,O'Connor Drywall (C0244),"drywall, masonry, roofing, painting, bricklaying",Waterford,52.2117,-7.0361,4.55,4,"inspection, installation, repair, emergency",0,60
+C0245,Byrne Bricklaying (C0245),"bricklaying, drywall",Drogheda,53.6655,-6.3282,4.79,32,renovation,17,80
+C0246,Farrell Welding (C0246),"welding, cabinetry, decking",Navan,53.6722,-6.7267,3.98,7,"renovation, installation, repair",18,80
+C0247,O'Brien Roofing (C0247),"roofing, cabinetry",Dublin,53.38,-6.2926,4.99,31,"emergency, maintenance, repair",13,65
+C0248,Walsh Carpentry (C0248),"carpentry, insulation, decking",Mullingar,53.5687,-7.3476,3.38,29,installation,1,40
+C0249,Brown Electrical (C0249),"electrical, fencing, decking, plumbing, carpentry",Kilkenny,52.7081,-7.2694,4.55,20,repair,11,75
+C0250,Burke Glazing (C0250),"glazing, insulation, painting, fencing, tiling",Tullamore,53.2565,-7.4648,2.98,1,"inspection, renovation, emergency",2,45
+C0251,Johnston Masonry (C0251),"masonry, painting, landscaping",Sligo,54.2425,-8.4177,4.28,13,"renovation, emergency",0,65
+C0252,McCarthy Insulation (C0252),"insulation, pest_control",Dublin,53.4055,-6.3495,5.0,33,inspection,27,80
+C0253,Brennan Decking (C0253),"decking, roofing, bricklaying",Sligo,54.2771,-8.4969,3.04,7,"emergency, installation",10,70
+C0254,Callaghan Bricklaying (C0254),"bricklaying, masonry, cabinetry",Tullamore,53.3172,-7.4508,4.48,20,"repair, renovation",10,85
+C0255,Callaghan Roofing (C0255),"roofing, cabinetry, fencing",Athlone,53.4215,-7.928,3.8,21,"renovation, inspection, emergency, repair",17,40
+C0256,Connolly Bricklaying (C0256),"bricklaying, electrical, decking, plastering, landscaping",Dublin,53.3718,-6.3239,2.83,11,renovation,7,75
+C0257,Connolly Insulation (C0257),"insulation, painting, fencing, tiling",Dublin,53.373,-6.3418,4.23,25,"installation, renovation, emergency, inspection",0,55
+C0258,Fitzgerald Tiling (C0258),"tiling, glazing, fencing, plastering, cabinetry",Limerick,52.6251,-8.5938,4.93,19,"repair, inspection",0,35
+C0259,Gallagher Fencing (C0259),"fencing, landscaping, bricklaying, roofing",Kilkenny,52.5989,-7.1676,4.53,17,renovation,22,55
+C0260,Flynn Carpentry (C0260),"carpentry, welding, cabinetry, tiling",Sligo,54.2248,-8.4752,3.78,12,"inspection, renovation, installation, maintenance",0,50
+C0261,Murphy Welding (C0261),"welding, glazing, hvac, plastering",Dundalk,53.9628,-6.4326,3.72,34,"renovation, inspection",8,35
+C0262,Connolly Flooring (C0262),"flooring, painting, pest_control, landscaping",Dundalk,53.952,-6.4019,4.56,35,"inspection, renovation, installation",0,55
+C0263,Thompson Welding (C0263),"welding, cabinetry, carpentry",Longford,53.7316,-7.777,4.29,7,"renovation, repair",14,40
+C0264,Walsh Carpentry (C0264),"carpentry, bricklaying, plumbing, insulation, welding",Limerick,52.6126,-8.6847,4.68,3,"inspection, maintenance, repair",14,65
+C0265,O'Brien Masonry (C0265),"masonry, welding, plumbing, flooring, painting",Sligo,54.3073,-8.4607,5.0,35,emergency,4,55
+C0266,Johnston Pest Control (C0266),"pest_control, carpentry, hvac, insulation",Tullamore,53.3126,-7.5734,4.18,25,"inspection, repair",0,65
+C0267,Mahony Bricklaying (C0267),"bricklaying, hvac, glazing, plumbing",Tullamore,53.2612,-7.4803,3.74,10,emergency,0,60
+C0268,Lynch Cabinetry (C0268),"cabinetry, bricklaying, roofing, fencing, tiling",Limerick,52.6176,-8.5959,3.95,17,inspection,0,75
+C0269,Moore Carpentry (C0269),"carpentry, landscaping, painting, plastering",Cork,51.8505,-8.4541,4.85,32,"emergency, installation",0,80
+C0270,O'Connor Decking (C0270),"decking, bricklaying, glazing, welding",Dundalk,53.9496,-6.4506,4.08,28,"renovation, installation",0,60
+C0271,Mahony Drywall (C0271),"drywall, insulation, decking, glazing",Galway,53.2205,-9.0963,3.74,20,"inspection, repair",0,85
+C0272,Duffy Plumbing (C0272),"plumbing, cabinetry",Cork,51.908,-8.4271,3.48,2,"maintenance, inspection",0,75
+C0273,Walsh Glazing (C0273),"glazing, flooring, tiling",Sligo,54.2642,-8.4757,4.4,19,"inspection, repair",5,70
+C0274,Collins Decking (C0274),"decking, pest_control, bricklaying",Galway,53.2156,-9.0097,4.81,31,"maintenance, emergency",0,35
+C0275,Byrne Cabinetry (C0275),"cabinetry, glazing, flooring",Dundalk,54.0667,-6.4366,5.0,31,"renovation, emergency, repair",0,65
+C0276,Quinn Cabinetry (C0276),"cabinetry, landscaping",Athlone,53.4259,-7.9672,3.59,25,"installation, renovation, maintenance",0,45
+C0277,Campbell Tiling (C0277),"tiling, carpentry, cabinetry",Sligo,54.2888,-8.419,4.02,18,"installation, emergency",16,85
+C0278,Byrne Plastering (C0278),"plastering, decking, roofing, masonry, plumbing",Sligo,54.2319,-8.4595,4.22,16,"renovation, inspection",0,80
+C0279,O'Donnell Roofing (C0279),"roofing, landscaping",Galway,53.2872,-8.9887,3.2,12,"maintenance, repair, installation",16,70
+C0280,McLoughlin Masonry (C0280),"masonry, bricklaying, roofing",Galway,53.2308,-9.0234,4.33,33,"inspection, renovation, maintenance, installation",0,45
+C0281,Mahony Plastering (C0281),"plastering, cabinetry",Cork,51.8501,-8.4799,3.98,33,inspection,0,40
+C0282,Byrne Bricklaying (C0282),"bricklaying, fencing, plumbing, masonry, cabinetry",Cork,51.9222,-8.4884,3.18,24,"installation, emergency, maintenance, repair",0,70
+C0283,Murphy Carpentry (C0283),"carpentry, hvac, fencing",Tullamore,53.2833,-7.5577,4.21,27,installation,23,60
+C0284,Thompson Painting (C0284),"painting, bricklaying, masonry, landscaping",Kilkenny,52.6449,-7.269,3.97,17,"renovation, installation, repair",0,75
+C0285,Collins Glazing (C0285),"glazing, fencing, decking",Sligo,54.3095,-8.4944,4.32,31,"renovation, maintenance",15,45
+C0286,O'Connor Cabinetry (C0286),"cabinetry, flooring, welding",Cork,51.8852,-8.4511,3.99,4,repair,0,80
+C0287,Clarke Carpentry (C0287),"carpentry, landscaping",Kilkenny,52.7058,-7.2627,3.33,15,"renovation, inspection, maintenance",27,45
+C0288,Byrne Insulation (C0288),"insulation, plumbing, plastering, cabinetry, hvac",Dundalk,54.0431,-6.403,4.34,13,"inspection, repair",12,50
+C0289,Johnston Roofing (C0289),"roofing, carpentry",Dundalk,53.9977,-6.4588,4.04,18,renovation,30,40
+C0290,Quinn Fencing (C0290),"fencing, decking, glazing, pest_control",Wexford,52.3497,-6.5183,3.44,18,"inspection, maintenance, emergency, renovation",0,40
+C0291,McLoughlin Cabinetry (C0291),"cabinetry, hvac",Wexford,52.382,-6.4069,5.0,22,"renovation, installation, inspection",25,50
+C0292,McLoughlin Insulation (C0292),"insulation, pest_control, plumbing, drywall",Tullamore,53.222,-7.4648,3.32,8,"renovation, repair",14,60
+C0293,Burke Landscaping (C0293),"landscaping, tiling",Wexford,52.286,-6.3856,4.66,19,"emergency, renovation, repair, inspection",0,85
+C0294,McLoughlin Drywall (C0294),"drywall, plastering, tiling",Longford,53.6924,-7.8533,4.33,16,"inspection, emergency",0,40
+C0295,Campbell Drywall (C0295),"drywall, plumbing",Cork,51.913,-8.477,5.0,35,"installation, repair, emergency",0,80
+C0296,Thompson Cabinetry (C0296),"cabinetry, masonry",Galway,53.2146,-9.0843,4.05,31,"installation, maintenance",15,60
+C0297,Boyle Plumbing (C0297),"plumbing, plastering",Navan,53.6962,-6.7377,3.72,25,"repair, emergency, installation",11,60
+C0298,Carroll Masonry (C0298),"masonry, plastering, pest_control, glazing, cabinetry",Galway,53.2648,-9.0439,3.94,26,"maintenance, emergency",18,65
+C0299,Healy Plastering (C0299),"plastering, bricklaying, decking, drywall, plumbing",Mullingar,53.5279,-7.2984,3.5,12,"emergency, renovation, maintenance, repair",0,45
+C0300,Burke Landscaping (C0300),"landscaping, drywall, painting",Dublin,53.321,-6.2854,4.41,29,"emergency, maintenance, installation",0,85
+C0301,Brennan Decking (C0301),"decking, pest_control, fencing",Drogheda,53.7387,-6.3584,4.21,12,"maintenance, installation, emergency, repair",5,45
+C0302,O'Connor Masonry (C0302),"masonry, decking, flooring, carpentry",Dundalk,53.9902,-6.4385,3.52,6,"renovation, emergency, installation",0,70
+C0303,Moore Decking (C0303),"decking, cabinetry, insulation, masonry",Tullamore,53.2933,-7.4096,3.78,11,repair,0,40
+C0304,Kelly Drywall (C0304),"drywall, fencing",Cork,51.931,-8.4713,3.63,4,maintenance,0,45
+C0305,Kelly Hvac (C0305),"hvac, tiling, decking, pest_control, insulation",Cork,51.8427,-8.5014,4.38,9,"installation, renovation, emergency",0,45
+C0306,Healy Decking (C0306),"decking, insulation, masonry",Navan,53.6695,-6.7157,5.0,34,"installation, inspection, repair",15,55
+C0307,Collins Landscaping (C0307),"landscaping, bricklaying, hvac, plumbing, cabinetry",Athlone,53.3983,-7.9344,4.85,34,"installation, emergency, maintenance, repair",20,50
+C0308,Hughes Fencing (C0308),"fencing, glazing",Tullamore,53.3198,-7.5002,2.81,13,"repair, installation",8,55
+C0309,McCarthy Tiling (C0309),"tiling, cabinetry, landscaping, hvac, fencing",Cork,51.8733,-8.451,4.29,27,"emergency, inspection, installation, maintenance",0,45
+C0310,Carroll Roofing (C0310),"roofing, painting",Dublin,53.3048,-6.2714,4.16,19,repair,0,35
+C0311,Byrne Welding (C0311),"welding, masonry, hvac",Sligo,54.2562,-8.4143,4.97,32,"maintenance, emergency",3,75
+C0312,Doyle Plastering (C0312),"plastering, landscaping, flooring",Sligo,54.3336,-8.4375,3.42,1,"installation, repair, maintenance, renovation",0,40
+C0313,Callaghan Drywall (C0313),"drywall, flooring, hvac",Wexford,52.3394,-6.5077,4.51,21,"repair, emergency, maintenance",7,40
+C0314,Moore Welding (C0314),"welding, plumbing, roofing, landscaping, painting",Limerick,52.6049,-8.7091,4.93,26,"renovation, inspection, repair, installation",8,45
+C0315,Thompson Pest Control (C0315),"pest_control, welding",Sligo,54.3116,-8.5435,4.26,4,"emergency, inspection",25,60
+C0316,Byrne Plastering (C0316),"plastering, plumbing, flooring, glazing, bricklaying",Tullamore,53.2721,-7.5001,4.2,17,"inspection, installation, repair",18,60
+C0317,Campbell Landscaping (C0317),"landscaping, fencing, roofing, carpentry, bricklaying",Athlone,53.4184,-7.891,4.15,29,"renovation, repair, maintenance, emergency",25,80
+C0318,Maguire Carpentry (C0318),"carpentry, fencing, flooring, plastering",Limerick,52.6957,-8.689,4.83,34,"emergency, installation, renovation",0,75
+C0319,Maguire Electrical (C0319),"electrical, bricklaying",Dundalk,53.972,-6.4892,4.02,12,"renovation, installation, emergency, maintenance",0,80
+C0320,Walsh Plumbing (C0320),"plumbing, plastering",Navan,53.649,-6.6564,4.1,32,"inspection, installation, emergency",2,80
+C0321,O'Sullivan Carpentry (C0321),"carpentry, hvac",Waterford,52.2114,-7.1585,4.86,5,"repair, renovation, inspection, emergency",6,75
+C0322,O'Connor Painting (C0322),"painting, decking, glazing, insulation, masonry",Navan,53.6879,-6.6724,3.13,7,"renovation, repair, installation",29,60
+C0323,Callaghan Glazing (C0323),"glazing, masonry, decking, welding",Wexford,52.388,-6.5076,3.53,16,"installation, renovation, maintenance, emergency",0,55
+C0324,Murphy Cabinetry (C0324),"cabinetry, bricklaying",Drogheda,53.6939,-6.4062,3.85,20,"maintenance, emergency, repair",0,70
+C0325,Walsh Bricklaying (C0325),"bricklaying, landscaping, glazing",Athlone,53.4324,-7.9283,3.99,16,"renovation, maintenance",26,70
+C0326,Ryan Decking (C0326),"decking, painting, hvac, electrical, flooring",Galway,53.3213,-9.0866,4.58,6,"installation, maintenance, repair, emergency",20,35
+C0327,Quinn Electrical (C0327),"electrical, hvac, cabinetry, pest_control, welding",Dundalk,53.9674,-6.3736,4.0,35,"installation, inspection, maintenance, renovation",0,65
+C0328,Callaghan Welding (C0328),"welding, carpentry, drywall",Galway,53.2586,-9.1315,3.33,4,"renovation, repair, inspection, installation",16,65
+C0329,Brennan Fencing (C0329),"fencing, cabinetry, tiling",Dundalk,54.0312,-6.3912,4.74,16,renovation,0,60
+C0330,O'Connor Welding (C0330),"welding, glazing, plumbing",Athlone,53.4824,-7.9198,4.41,20,"inspection, repair, installation, maintenance",8,50
+C0331,Connolly Bricklaying (C0331),"bricklaying, carpentry, painting, electrical",Dundalk,53.9506,-6.37,5.0,16,emergency,0,35
+C0332,Flynn Fencing (C0332),"fencing, plastering, decking",Athlone,53.4539,-7.9319,4.05,35,"renovation, maintenance",0,85
+C0333,Boyle Landscaping (C0333),"landscaping, roofing",Wexford,52.3095,-6.4696,3.31,4,maintenance,0,55
+C0334,Clarke Painting (C0334),"painting, plumbing, hvac, flooring",Dundalk,54.01,-6.3672,4.8,15,"installation, inspection, maintenance",0,75
+C0335,O'Connor Electrical (C0335),"electrical, tiling",Sligo,54.2188,-8.4429,4.2,34,"renovation, emergency, repair",17,55
+C0336,Callaghan Landscaping (C0336),"landscaping, flooring",Tullamore,53.3278,-7.5383,4.06,2,"installation, repair, maintenance",17,85
+C0337,Burke Masonry (C0337),"masonry, tiling, bricklaying",Drogheda,53.7118,-6.4224,5.0,28,"inspection, renovation",7,45
+C0338,O'Brien Masonry (C0338),"masonry, bricklaying, roofing",Waterford,52.2662,-7.0294,3.81,21,repair,0,45
+C0339,Healy Welding (C0339),"welding, masonry",Navan,53.7048,-6.7221,3.91,27,"maintenance, repair",0,80
+C0340,Kelly Pest Control (C0340),"pest_control, decking, tiling, fencing",Drogheda,53.701,-6.3222,4.71,15,"repair, inspection, installation, emergency",6,65
+C0341,Carroll Bricklaying (C0341),"bricklaying, roofing, plastering, tiling, electrical",Sligo,54.3306,-8.526,4.22,27,"repair, maintenance",0,70
+C0342,Mahony Welding (C0342),"welding, insulation, tiling, masonry, flooring",Mullingar,53.5541,-7.3596,3.39,3,"installation, inspection, maintenance",0,70
+C0343,Callaghan Tiling (C0343),"tiling, cabinetry",Sligo,54.2631,-8.4284,3.74,35,repair,0,65
+C0344,Boyle Hvac (C0344),"hvac, insulation, roofing, masonry",Longford,53.7779,-7.7656,4.52,19,"installation, renovation",0,75
+C0345,Kennedy Decking (C0345),"decking, fencing, bricklaying",Cork,51.8929,-8.4042,3.66,26,"installation, maintenance",0,85
+C0346,Healy Painting (C0346),"painting, carpentry, pest_control",Longford,53.7112,-7.7955,4.58,29,"renovation, inspection, repair, installation",2,45
+C0347,Daly Decking (C0347),"decking, bricklaying, roofing, pest_control",Longford,53.7047,-7.7514,3.78,12,"emergency, repair, maintenance, installation",1,80
+C0348,Murphy Plumbing (C0348),"plumbing, insulation, drywall, fencing",Tullamore,53.2869,-7.4901,4.27,35,"inspection, installation",0,70
+C0349,Murray Tiling (C0349),"tiling, fencing",Cork,51.8444,-8.5389,3.43,18,"maintenance, repair, renovation",27,80
+C0350,O'Connor Carpentry (C0350),"carpentry, electrical, painting, masonry",Waterford,52.28,-7.0901,3.28,12,"installation, inspection",0,35
+C0351,Martin Welding (C0351),"welding, glazing, flooring, carpentry",Cork,51.8546,-8.4406,4.35,28,"emergency, inspection, installation",0,50
+C0352,Walsh Painting (C0352),"painting, decking",Drogheda,53.7159,-6.3221,4.25,34,"installation, inspection, emergency",0,80
+C0353,Boyle Bricklaying (C0353),"bricklaying, decking, drywall, cabinetry",Drogheda,53.6858,-6.3938,4.01,32,"maintenance, renovation",0,85
+C0354,Byrne Plastering (C0354),"plastering, masonry",Tullamore,53.254,-7.478,4.23,27,"maintenance, repair",9,40
+C0355,O'Donnell Cabinetry (C0355),"cabinetry, fencing, welding, plumbing",Waterford,52.2732,-7.1949,3.44,8,"repair, emergency",30,85
+C0356,Burke Electrical (C0356),"electrical, bricklaying, drywall, decking, insulation",Sligo,54.2721,-8.4196,3.99,35,inspection,0,85
+C0357,Collins Plastering (C0357),"plastering, decking",Athlone,53.3718,-8.0038,4.41,22,emergency,21,75
+C0358,Daly Decking (C0358),"decking, flooring, roofing",Mullingar,53.5505,-7.3715,2.54,8,emergency,0,70
+C0359,Campbell Glazing (C0359),"glazing, insulation, hvac",Longford,53.7618,-7.7498,3.48,14,installation,0,70
+C0360,Daly Plastering (C0360),"plastering, welding, drywall",Longford,53.7607,-7.864,4.37,34,inspection,5,50
+C0361,Byrne Insulation (C0361),"insulation, flooring",Navan,53.6752,-6.6644,4.77,34,emergency,0,35
+C0362,Lynch Plumbing (C0362),"plumbing, decking, hvac, plastering",Cork,51.8616,-8.5158,4.35,21,"installation, maintenance, emergency",0,55
+C0363,Callaghan Pest Control (C0363),"pest_control, fencing",Cork,51.8767,-8.5401,4.94,33,"inspection, repair, renovation",0,80
+C0364,Martin Fencing (C0364),"fencing, insulation, electrical, bricklaying",Longford,53.776,-7.8807,3.87,2,"maintenance, renovation, installation, repair",0,80
+C0365,Brown Pest Control (C0365),"pest_control, glazing, hvac, welding, plastering",Longford,53.7357,-7.8731,5.0,35,"maintenance, installation, emergency, inspection",25,70
+C0366,Johnston Tiling (C0366),"tiling, bricklaying, landscaping",Sligo,54.2386,-8.401,4.71,24,"emergency, installation, inspection",0,70
+C0367,O'Sullivan Drywall (C0367),"drywall, insulation, roofing, hvac",Cork,51.8872,-8.437,3.86,23,emergency,3,55
+C0368,Martin Flooring (C0368),"flooring, decking, masonry, tiling, cabinetry",Wexford,52.323,-6.492,3.55,11,"installation, inspection, emergency, renovation",6,85
+C0369,Callaghan Decking (C0369),"decking, drywall",Dundalk,53.9607,-6.4148,3.13,8,"installation, maintenance, inspection",20,65
+C0370,Gallagher Electrical (C0370),"electrical, carpentry, plastering, bricklaying, plumbing",Athlone,53.4183,-7.9782,3.36,10,"repair, renovation, emergency, inspection",30,85
+C0371,Callaghan Glazing (C0371),"glazing, carpentry, plumbing, cabinetry, flooring",Waterford,52.3154,-7.1999,3.79,9,"maintenance, emergency, renovation",0,80
+C0372,Murray Flooring (C0372),"flooring, pest_control, decking, masonry",Kilkenny,52.6736,-7.2493,4.29,35,"inspection, installation",12,65
+C0373,Farrell Bricklaying (C0373),"bricklaying, pest_control, plumbing, carpentry",Galway,53.3277,-9.1224,4.17,2,"renovation, installation",29,80
+C0374,Clarke Pest Control (C0374),"pest_control, roofing, insulation, cabinetry, masonry",Longford,53.7102,-7.8564,5.0,29,inspection,0,50
+C0375,Doyle Masonry (C0375),"masonry, fencing, glazing, electrical",Navan,53.6624,-6.5983,2.71,3,repair,17,55
+C0376,Martin Cabinetry (C0376),"cabinetry, carpentry",Sligo,54.2923,-8.4466,3.52,16,renovation,26,80
+C0377,Martin Welding (C0377),"welding, fencing",Waterford,52.2682,-7.1404,2.78,1,"emergency, renovation, repair",0,80
+C0378,O'Donnell Decking (C0378),"decking, landscaping, electrical, drywall",Navan,53.599,-6.5931,3.86,11,emergency,0,45
+C0379,McLoughlin Landscaping (C0379),"landscaping, pest_control",Wexford,52.2786,-6.5332,3.34,9,"inspection, repair",12,45
+C0380,Burke Drywall (C0380),"drywall, roofing, cabinetry",Waterford,52.3174,-7.026,3.2,3,"installation, renovation",8,85
+C0381,Doyle Plastering (C0381),"plastering, decking, glazing",Sligo,54.2229,-8.4826,2.94,4,"emergency, installation, repair, inspection",13,70
+C0382,Fitzgerald Cabinetry (C0382),"cabinetry, masonry, plumbing",Waterford,52.2451,-7.1433,3.25,19,maintenance,21,60
+C0383,Brown Pest Control (C0383),"pest_control, landscaping, welding, decking, cabinetry",Mullingar,53.5587,-7.2933,3.59,7,"inspection, emergency",6,60
+C0384,Hughes Plumbing (C0384),"plumbing, carpentry",Wexford,52.2886,-6.5346,4.16,1,"emergency, repair, renovation, inspection",0,35
+C0385,Mahony Electrical (C0385),"electrical, plastering",Drogheda,53.6735,-6.3279,3.57,8,"maintenance, repair",0,70
+C0386,Brennan Insulation (C0386),"insulation, landscaping",Dundalk,53.9799,-6.3544,3.97,28,"maintenance, installation, inspection",0,35
+C0387,Maguire Roofing (C0387),"roofing, insulation, carpentry, drywall",Waterford,52.2123,-7.1028,3.52,13,"repair, inspection, maintenance, renovation",4,35
+C0388,Kelly Decking (C0388),"decking, landscaping",Cork,51.9461,-8.5388,4.05,29,maintenance,9,45
+C0389,O'Brien Flooring (C0389),"flooring, decking, plumbing, cabinetry",Navan,53.6576,-6.7708,3.81,32,"maintenance, inspection, emergency, repair",13,35
+C0390,Walsh Glazing (C0390),"glazing, fencing",Dundalk,54.0499,-6.358,4.14,22,"renovation, repair, inspection",13,85
+C0391,Lynch Flooring (C0391),"flooring, painting, glazing, drywall",Limerick,52.6206,-8.6819,4.02,6,"installation, renovation",0,75
+C0392,Burke Drywall (C0392),"drywall, fencing, insulation, plumbing",Dundalk,53.9557,-6.3531,3.1,3,installation,0,85
+C0393,Boyle Fencing (C0393),"fencing, bricklaying, tiling, carpentry, electrical",Dundalk,53.9545,-6.3687,3.59,10,"maintenance, repair",29,55
+C0394,O'Sullivan Insulation (C0394),"insulation, roofing",Mullingar,53.4796,-7.321,3.56,5,"maintenance, repair",0,85
+C0395,Byrne Painting (C0395),"painting, decking, fencing, bricklaying",Kilkenny,52.6653,-7.2744,4.53,21,emergency,0,65
+C0396,McCarthy Fencing (C0396),"fencing, roofing, insulation, tiling",Galway,53.2227,-8.9943,2.65,3,"repair, maintenance, installation, inspection",0,45
+C0397,Martin Decking (C0397),"decking, hvac",Longford,53.7507,-7.8527,3.87,27,"inspection, installation, renovation",0,45
+C0398,Boyle Pest Control (C0398),"pest_control, roofing",Drogheda,53.7719,-6.3332,3.45,32,"emergency, installation, maintenance",7,40
+C0399,Healy Pest Control (C0399),"pest_control, glazing",Wexford,52.356,-6.5035,3.84,35,"maintenance, repair",30,70
+C0400,Connolly Roofing (C0400),"roofing, electrical, decking",Sligo,54.2418,-8.5209,4.09,24,"maintenance, renovation, inspection, emergency",0,35
+C0401,Lynch Carpentry (C0401),"carpentry, tiling",Sligo,54.3063,-8.4044,3.86,29,"maintenance, emergency",0,50
+C0402,Ryan Plastering (C0402),"plastering, flooring, tiling, carpentry, drywall",Navan,53.6997,-6.7453,4.09,32,"repair, installation, emergency, maintenance",0,50
+C0403,McCarthy Landscaping (C0403),"landscaping, plastering, welding, bricklaying",Dundalk,53.9623,-6.4111,3.42,3,"repair, emergency, renovation, installation",26,85
+C0404,Hughes Decking (C0404),"decking, fencing, tiling",Drogheda,53.7607,-6.358,3.4,6,"inspection, installation",9,35
+C0405,Hughes Tiling (C0405),"tiling, pest_control, welding, masonry, decking",Navan,53.7104,-6.7642,4.71,10,"renovation, inspection, maintenance, repair",0,70
+C0406,Walsh Insulation (C0406),"insulation, drywall",Tullamore,53.2809,-7.5767,3.27,16,"repair, renovation, emergency, inspection",0,40
+C0407,Johnston Hvac (C0407),"hvac, roofing, insulation, plumbing, fencing",Dublin,53.312,-6.1934,4.45,30,"renovation, maintenance, inspection, repair",11,75
+C0408,Boyle Masonry (C0408),"masonry, landscaping, fencing, plastering",Dublin,53.3955,-6.2179,2.5,6,inspection,22,60
+C0409,Campbell Painting (C0409),"painting, flooring",Longford,53.6886,-7.7892,3.96,24,inspection,7,45
+C0410,Quinn Fencing (C0410),"fencing, painting, drywall",Athlone,53.4024,-7.8691,3.85,14,"emergency, maintenance, inspection, repair",0,70
+C0411,Campbell Drywall (C0411),"drywall, fencing",Wexford,52.3729,-6.3831,4.94,35,repair,15,40
+C0412,Doyle Roofing (C0412),"roofing, hvac, carpentry, painting, pest_control",Cork,51.9221,-8.4763,3.58,18,"inspection, maintenance",0,85
+C0413,Lynch Drywall (C0413),"drywall, glazing, masonry",Wexford,52.2845,-6.3964,4.26,29,"inspection, emergency",0,60
+C0414,Daly Drywall (C0414),"drywall, decking, cabinetry, insulation",Dundalk,54.0171,-6.3332,4.19,30,"repair, emergency, renovation",0,55
+C0415,O'Connor Bricklaying (C0415),"bricklaying, glazing",Tullamore,53.2993,-7.5276,3.65,19,"renovation, repair",0,40
+C0416,Kennedy Decking (C0416),"decking, bricklaying, insulation, landscaping",Dublin,53.3144,-6.223,4.21,24,"emergency, repair, renovation",0,45
+C0417,Gallagher Painting (C0417),"painting, plumbing, flooring, drywall",Wexford,52.2774,-6.4204,4.89,10,"renovation, emergency, installation",25,80
+C0418,Martin Decking (C0418),"decking, insulation, welding",Dundalk,54.057,-6.4698,3.23,8,emergency,0,80
+C0419,Duffy Insulation (C0419),"insulation, glazing, carpentry",Mullingar,53.5291,-7.2875,4.77,21,"repair, maintenance, inspection",0,70
+C0420,Maguire Cabinetry (C0420),"cabinetry, flooring",Dundalk,53.9871,-6.386,4.06,13,renovation,0,45
+C0421,Callaghan Glazing (C0421),"glazing, flooring, pest_control, plumbing, hvac",Navan,53.6033,-6.6404,3.19,23,"renovation, installation, inspection, repair",0,65
+C0422,Martin Bricklaying (C0422),"bricklaying, decking, carpentry, pest_control, plastering",Navan,53.7114,-6.6768,5.0,20,"maintenance, inspection, installation",0,65
+C0423,Connolly Masonry (C0423),"masonry, roofing, fencing, insulation",Dundalk,54.0155,-6.4873,4.0,9,"inspection, emergency, installation",15,50
+C0424,Healy Bricklaying (C0424),"bricklaying, landscaping",Dublin,53.3899,-6.2652,4.99,20,"installation, repair, renovation",21,50
+C0425,Martin Landscaping (C0425),"landscaping, drywall",Dublin,53.3577,-6.194,3.13,5,"renovation, maintenance, emergency, installation",1,55
+C0426,McCarthy Bricklaying (C0426),"bricklaying, welding",Galway,53.2536,-9.1373,4.0,30,"installation, emergency, maintenance",0,75
+C0427,O'Connor Cabinetry (C0427),"cabinetry, plastering",Dundalk,54.0142,-6.3379,3.83,12,"emergency, renovation, maintenance",0,60
+C0428,Campbell Plumbing (C0428),"plumbing, bricklaying, cabinetry",Mullingar,53.5594,-7.3539,3.23,19,"maintenance, repair",0,50
+C0429,Doyle Fencing (C0429),"fencing, cabinetry, pest_control",Mullingar,53.5642,-7.2619,2.58,8,"emergency, renovation, inspection, maintenance",29,80
+C0430,McCarthy Roofing (C0430),"roofing, hvac, plumbing, painting",Wexford,52.3797,-6.5277,4.46,15,"emergency, repair",0,40
+C0431,O'Sullivan Carpentry (C0431),"carpentry, plumbing",Kilkenny,52.598,-7.216,4.34,31,installation,0,55
+C0432,Doyle Hvac (C0432),"hvac, plumbing",Dublin,53.4002,-6.3133,3.45,7,"repair, emergency",0,45
+C0433,Nolan Decking (C0433),"decking, glazing, pest_control, roofing",Mullingar,53.5343,-7.4103,4.54,33,inspection,0,50
+C0434,Nolan Fencing (C0434),"fencing, plumbing, painting",Waterford,52.3015,-7.1147,3.08,14,"installation, maintenance",0,60
+C0435,McCarthy Plastering (C0435),"plastering, cabinetry, tiling, masonry, painting",Kilkenny,52.6536,-7.2698,4.22,21,"inspection, maintenance, renovation",0,40
+C0436,Connolly Insulation (C0436),"insulation, hvac, pest_control, tiling",Kilkenny,52.7123,-7.2578,4.4,27,installation,12,45
+C0437,Duffy Painting (C0437),"painting, flooring, insulation, cabinetry, carpentry",Dublin,53.4071,-6.2168,3.99,8,"maintenance, emergency",11,50
+C0438,Johnston Painting (C0438),"painting, tiling, masonry, drywall, landscaping",Drogheda,53.7006,-6.3261,4.38,18,"installation, inspection, emergency, maintenance",4,40
+C0439,Kelly Drywall (C0439),"drywall, tiling, bricklaying, plumbing, painting",Waterford,52.3159,-7.1312,3.83,4,"repair, emergency, maintenance",22,75
+C0440,McLoughlin Insulation (C0440),"insulation, plastering, hvac, drywall, cabinetry",Tullamore,53.279,-7.4332,3.82,33,maintenance,29,40
+C0441,Daly Welding (C0441),"welding, flooring, insulation, fencing, electrical",Kilkenny,52.7003,-7.3053,3.85,3,"repair, emergency, installation, renovation",19,85
+C0442,McLoughlin Drywall (C0442),"drywall, fencing, roofing, cabinetry, electrical",Sligo,54.276,-8.3913,4.9,26,"emergency, renovation, maintenance",0,35
+C0443,Collins Glazing (C0443),"glazing, decking, plumbing, welding",Galway,53.2601,-9.1366,4.56,25,"repair, renovation",19,40
+C0444,O'Connor Hvac (C0444),"hvac, painting",Longford,53.67,-7.8311,4.35,22,"renovation, installation, inspection, repair",0,70
+C0445,Maguire Welding (C0445),"welding, flooring",Drogheda,53.6699,-6.3246,4.04,25,"installation, inspection, emergency",0,55
+C0446,Ryan Plastering (C0446),"plastering, drywall, carpentry, pest_control, hvac",Athlone,53.3996,-7.9275,4.13,17,"inspection, maintenance",19,40
+C0447,Daly Landscaping (C0447),"landscaping, carpentry, cabinetry, drywall",Drogheda,53.7185,-6.3921,4.49,28,"repair, installation, inspection",0,75
+C0448,Murray Plumbing (C0448),"plumbing, cabinetry, roofing",Sligo,54.2959,-8.4178,5.0,32,"emergency, inspection, installation, renovation",2,75
+C0449,O'Brien Insulation (C0449),"insulation, bricklaying, tiling, decking",Limerick,52.6799,-8.5644,4.32,20,"emergency, repair, renovation",8,65
+C0450,Moore Bricklaying (C0450),"bricklaying, plastering",Limerick,52.6994,-8.6608,2.99,2,"inspection, installation, renovation, emergency",7,45
+C0451,Maguire Plumbing (C0451),"plumbing, landscaping, decking",Waterford,52.2932,-7.1901,3.66,12,emergency,28,40
+C0452,O'Donnell Glazing (C0452),"glazing, carpentry, flooring, bricklaying, tiling",Longford,53.7557,-7.7219,3.51,8,"installation, maintenance, repair",25,60
+C0453,Hughes Tiling (C0453),"tiling, masonry, plastering, bricklaying, painting",Athlone,53.3944,-7.9246,3.86,12,"inspection, emergency, maintenance, repair",0,70
+C0454,Campbell Landscaping (C0454),"landscaping, bricklaying, glazing",Dundalk,54.0476,-6.4911,4.76,31,renovation,2,85
+C0455,Fitzgerald Fencing (C0455),"fencing, flooring, hvac, glazing",Limerick,52.6504,-8.5529,3.25,8,"emergency, renovation, maintenance, installation",0,45
+C0456,Martin Welding (C0456),"welding, masonry, electrical, landscaping, carpentry",Longford,53.756,-7.723,4.27,32,"renovation, installation, maintenance",23,55
+C0457,Ryan Glazing (C0457),"glazing, masonry",Wexford,52.3539,-6.5202,3.91,21,"renovation, repair, maintenance, inspection",0,55
+C0458,Flynn Painting (C0458),"painting, roofing",Athlone,53.4495,-7.8925,3.92,16,"inspection, installation",11,70
+C0459,Kennedy Landscaping (C0459),"landscaping, roofing, welding",Sligo,54.2638,-8.4982,4.15,19,"maintenance, renovation",21,80
+C0460,O'Connor Carpentry (C0460),"carpentry, insulation, plastering",Dundalk,53.955,-6.3837,4.45,17,"repair, maintenance, emergency",0,80
+C0461,Quinn Cabinetry (C0461),"cabinetry, masonry",Cork,51.9241,-8.5313,4.6,30,"emergency, installation, inspection",0,50
+C0462,Hughes Hvac (C0462),"hvac, plastering, masonry",Drogheda,53.753,-6.4409,3.19,12,"repair, inspection, installation",12,80
+C0463,Farrell Carpentry (C0463),"carpentry, plumbing, drywall, bricklaying, welding",Dundalk,54.0373,-6.4488,3.84,26,inspection,0,60
+C0464,McLoughlin Drywall (C0464),"drywall, glazing, electrical",Longford,53.7281,-7.8212,2.63,1,"renovation, emergency, repair, inspection",0,45
+C0465,Flynn Cabinetry (C0465),"cabinetry, drywall, welding",Waterford,52.2513,-7.1532,4.62,30,"maintenance, repair, installation",27,55
+C0466,Brennan Masonry (C0466),"masonry, hvac, landscaping, fencing",Navan,53.6451,-6.7417,4.77,34,"repair, inspection, installation, maintenance",0,35
+C0467,Maguire Electrical (C0467),"electrical, drywall, landscaping",Limerick,52.6087,-8.6525,3.57,11,"installation, renovation, maintenance, emergency",4,60
+C0468,Carroll Hvac (C0468),"hvac, roofing, decking",Cork,51.9061,-8.4462,3.82,33,"inspection, maintenance",0,80
+C0469,Doyle Carpentry (C0469),"carpentry, tiling, drywall, painting, welding",Galway,53.258,-9.0405,3.13,2,emergency,0,40
+C0470,Brennan Insulation (C0470),"insulation, landscaping, plumbing, welding, electrical",Sligo,54.3303,-8.3861,5.0,29,"repair, maintenance",10,60
+C0471,Moore Carpentry (C0471),"carpentry, fencing",Tullamore,53.3297,-7.4231,4.5,25,maintenance,6,65
+C0472,Daly Hvac (C0472),"hvac, bricklaying, painting, pest_control, drywall",Tullamore,53.3223,-7.4703,4.47,28,"renovation, maintenance, emergency",0,70
+C0473,Farrell Drywall (C0473),"drywall, landscaping, masonry, carpentry, fencing",Sligo,54.2278,-8.4737,3.68,24,"renovation, repair, inspection, installation",0,85
+C0474,Walsh Hvac (C0474),"hvac, insulation",Wexford,52.3858,-6.4673,3.86,28,"repair, emergency",17,65
+C0475,Hughes Fencing (C0475),"fencing, carpentry",Waterford,52.2106,-7.0811,2.83,3,"emergency, renovation, maintenance",1,40
+C0476,Daly Roofing (C0476),"roofing, pest_control, flooring, electrical, carpentry",Navan,53.6305,-6.6411,4.15,27,"inspection, emergency, renovation, maintenance",0,40
+C0477,Martin Painting (C0477),"painting, masonry, fencing, plumbing",Navan,53.648,-6.6985,3.36,1,"emergency, inspection, renovation, installation",23,85
+C0478,Doyle Carpentry (C0478),"carpentry, bricklaying, decking, plumbing",Kilkenny,52.692,-7.2095,3.85,13,"maintenance, repair",0,45
+C0479,Martin Masonry (C0479),"masonry, fencing, plastering",Dundalk,53.9996,-6.4739,3.39,6,"renovation, installation",16,35
+C0480,Burke Decking (C0480),"decking, tiling, plastering, hvac, flooring",Mullingar,53.4668,-7.3146,4.1,4,"installation, renovation, emergency, maintenance",0,70
+C0481,Hughes Tiling (C0481),"tiling, electrical, cabinetry, plumbing, masonry",Wexford,52.3836,-6.5323,3.62,21,"installation, renovation, maintenance",0,50
+C0482,Mahony Insulation (C0482),"insulation, tiling, cabinetry, decking",Sligo,54.319,-8.4374,3.92,22,"repair, emergency, installation, renovation",22,85
+C0483,Lynch Drywall (C0483),"drywall, roofing, plastering, hvac",Navan,53.6116,-6.6828,3.44,6,"installation, emergency, repair, maintenance",1,60
+C0484,O'Brien Glazing (C0484),"glazing, roofing, decking, cabinetry",Longford,53.7081,-7.8693,3.24,3,"maintenance, inspection",0,55
+C0485,Ryan Electrical (C0485),"electrical, fencing, landscaping, bricklaying",Athlone,53.4751,-7.9519,4.19,33,"maintenance, renovation, inspection, emergency",0,40
+C0486,Connolly Plastering (C0486),"plastering, glazing",Galway,53.2957,-9.0096,3.57,11,"renovation, maintenance, repair, emergency",0,45
+C0487,Connolly Insulation (C0487),"insulation, masonry, plumbing",Cork,51.8991,-8.5503,4.2,16,"renovation, installation, emergency",8,45
+C0488,Flynn Tiling (C0488),"tiling, bricklaying, masonry, fencing, cabinetry",Tullamore,53.3093,-7.5138,3.76,30,installation,0,35
+C0489,Farrell Carpentry (C0489),"carpentry, welding",Navan,53.6002,-6.6347,3.26,21,"inspection, maintenance",23,85
+C0490,Collins Masonry (C0490),"masonry, flooring, fencing, hvac",Longford,53.6685,-7.8394,4.58,21,"renovation, installation",0,50
+C0491,McCarthy Glazing (C0491),"glazing, flooring, plastering, hvac, carpentry",Longford,53.7301,-7.7925,2.96,3,"maintenance, inspection",17,60
+C0492,Moore Plumbing (C0492),"plumbing, pest_control, fencing",Tullamore,53.3138,-7.5242,3.78,17,"inspection, maintenance, renovation, repair",0,75
+C0493,Brown Electrical (C0493),"electrical, painting",Athlone,53.4046,-7.9882,4.0,29,"emergency, renovation",0,80
+C0494,Brennan Flooring (C0494),"flooring, cabinetry, tiling",Dundalk,54.011,-6.4602,4.47,7,"installation, maintenance, repair",27,65
+C0495,Campbell Electrical (C0495),"electrical, masonry",Cork,51.9197,-8.4931,3.08,9,"emergency, inspection, installation, renovation",0,70
+C0496,Brown Masonry (C0496),"masonry, roofing, bricklaying, cabinetry, fencing",Navan,53.6083,-6.6446,4.45,32,renovation,0,70
+C0497,Connolly Fencing (C0497),"fencing, glazing, painting",Dublin,53.2946,-6.3227,4.62,27,"emergency, renovation, inspection",0,35
+C0498,Daly Bricklaying (C0498),"bricklaying, decking, masonry",Tullamore,53.3206,-7.5401,3.86,4,"maintenance, renovation, emergency, inspection",14,70
+C0499,McCarthy Decking (C0499),"decking, insulation, welding, flooring",Drogheda,53.7493,-6.3552,4.86,31,"installation, renovation, repair, emergency",0,80
+C0500,Carroll Flooring (C0500),"flooring, tiling, pest_control, welding, electrical",Dundalk,54.0265,-6.339,3.37,29,inspection,25,55
