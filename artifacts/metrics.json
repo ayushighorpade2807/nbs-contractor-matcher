@@ -1,0 +1,140 @@
+{
+  "data": {
+    "synthetic": true,
+    "contractors": 300,
+    "job_offers": 6000,
+    "accept_rate": 0.839,
+    "train_contractors": 240,
+    "test_contractors": 60,
+    "contractors_in_both_sets": 0
+  },
+  "chosen_model": "Logistic Regression",
+  "best_cv_model": "Random Forest",
+  "threshold": 0.88,
+  "cv": {
+    "Logistic Regression": {
+      "cv_roc_auc_mean": 0.829,
+      "cv_roc_auc_std": 0.014
+    },
+    "Random Forest": {
+      "cv_roc_auc_mean": 0.833,
+      "cv_roc_auc_std": 0.02
+    },
+    "Gradient Boosting": {
+      "cv_roc_auc_mean": 0.826,
+      "cv_roc_auc_std": 0.016
+    }
+  },
+  "test": {
+    "roc_auc": 0.822,
+    "avg_precision_rejections": 0.55,
+    "balanced_accuracy": 0.74,
+    "accuracy": 0.687,
+    "f1_accept": 0.783,
+    "recall_accept": 0.664,
+    "recall_reject": 0.815,
+    "brier": 0.097,
+    "confusion": {
+      "tn": 141,
+      "fp": 32,
+      "fn": 327,
+      "tp": 647
+    }
+  },
+  "calibration": [
+    {
+      "predicted": 0.491,
+      "observed": 0.539
+    },
+    {
+      "predicted": 0.798,
+      "observed": 0.848
+    },
+    {
+      "predicted": 0.911,
+      "observed": 0.943
+    },
+    {
+      "predicted": 0.96,
+      "observed": 0.944
+    },
+    {
+      "predicted": 0.984,
+      "observed": 0.974
+    }
+  ],
+  "test_by_model": {
+    "Logistic Regression": {
+      "roc_auc": 0.822,
+      "avg_precision_rejections": 0.55,
+      "balanced_accuracy": 0.74,
+      "accuracy": 0.687,
+      "f1_accept": 0.783,
+      "recall_accept": 0.664,
+      "recall_reject": 0.815,
+      "brier": 0.097,
+      "confusion": {
+        "tn": 141,
+        "fp": 32,
+        "fn": 327,
+        "tp": 647
+      }
+    },
+    "Random Forest": {
+      "roc_auc": 0.828,
+      "avg_precision_rejections": 0.565,
+      "balanced_accuracy": 0.75,
+      "accuracy": 0.724,
+      "f1_accept": 0.815,
+      "recall_accept": 0.714,
+      "recall_reject": 0.786,
+      "brier": 0.094,
+      "confusion": {
+        "tn": 136,
+        "fp": 37,
+        "fn": 279,
+        "tp": 695
+      }
+    },
+    "Gradient Boosting": {
+      "roc_auc": 0.83,
+      "avg_precision_rejections": 0.554,
+      "balanced_accuracy": 0.756,
+      "accuracy": 0.746,
+      "f1_accept": 0.832,
+      "recall_accept": 0.742,
+      "recall_reject": 0.769,
+      "brier": 0.095,
+      "confusion": {
+        "tn": 133,
+        "fp": 40,
+        "fn": 251,
+        "tp": 723
+      }
+    },
+    "Baseline (always 'accept')": {
+      "roc_auc": 0.5,
+      "avg_precision_rejections": 0.151,
+      "balanced_accuracy": 0.5,
+      "accuracy": 0.849,
+      "f1_accept": 0.918,
+      "recall_accept": 1.0,
+      "recall_reject": 0.0,
+      "brier": 0.151,
+      "confusion": {
+        "tn": 0,
+        "fp": 173,
+        "fn": 0,
+        "tp": 974
+      }
+    }
+  },
+  "features": [
+    "skill_overlap",
+    "same_location",
+    "jobtype_match",
+    "is_emergency",
+    "rating",
+    "available"
+  ]
+}
